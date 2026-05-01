@@ -1,50 +1,93 @@
-# Welcome to your Expo app 👋
+# 🚗 BZM Motors
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido com **React Native** e **Expo** para gerenciamento de veículos. Permite que usuários cadastrem, visualizem e editem seus veículos de forma simples e intuitiva.
 
-## Get started
+---
 
-1. Install dependencies
+## 📱 Telas
 
-   ```bash
-   npm install
-   ```
+| Tela | Descrição |
+|------|-----------|
+| `InicialPage` | Tela de boas-vindas / splash screen |
+| `LoginScreen` | Autenticação do usuário |
+| `RegisterUser` | Cadastro de novo usuário |
+| `HomeScreens` | Tela principal após login |
+| `MyVehicles` | Lista de veículos do usuário |
+| `RegisterVehicle` | Cadastro de novo veículo |
+| `EditVehicle` | Edição de veículo existente |
+| `UserScreen` | Perfil e dados do usuário |
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Tecnologias
 
-In the output, you'll find options to open the app in a
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📁 Estrutura do Projeto
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+BZM_MOTORS/
+├── app/                  # Configurações gerais do app
+├── assets/               # Imagens, fontes e recursos estáticos
+├── components/           # Componentes reutilizáveis
+├── constants/            # Constantes e configurações globais
+├── hooks/                # Custom hooks
+├── scripts/              # Scripts utilitários
+├── services/             # Chamadas de API e serviços externos
+├── src/
+│   ├── models/           # Interfaces e tipos de dados
+│   ├── screens/          # Telas da aplicação
+│   └── utils/            # Funções utilitárias
+├── app.json
+├── package.json
+└── tsconfig.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Como rodar o projeto
 
-To learn more about developing your project with Expo, look at the following resources:
+### Pré-requisitos
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- [Node.js](https://nodejs.org/) instalado
+- [Expo CLI](https://docs.expo.dev/get-started/installation/) instalado
+- Aplicativo **Expo Go** no celular (opcional)
 
-## Join the community
+### Instalação
 
-Join our community of developers creating universal apps.
+1. Clone o repositório:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+git clone https://github.com/seu-usuario/bzm-motors.git
+cd bzm-motors
+```
+
+2. Instale as dependências:
+
+```bash
+npm install
+```
+
+3. Inicie o projeto:
+
+```bash
+npx expo start
+```
+
+### Executando o app
+
+Após iniciar, você pode rodar em:
+
+- 📱 **Dispositivo físico** — escaneie o QR Code com o [Expo Go](https://expo.dev/go)
+- 🤖 **Android** — pressione `a` no terminal para abrir no emulador Android
+- 🍎 **iOS** — pressione `i` no terminal para abrir no simulador iOS
+
+---
+
+## 👨‍🎓 Autor
+
+Desenvolvido como projeto acadêmico na **FATEC JALES**.
